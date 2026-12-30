@@ -1,0 +1,12 @@
+sources:
+  - name: databricks_data_engineering
+    database: workspace
+    description: Raw CSV exports
+    schema: databricks_engineering
+    tables: 
+      - name: inventory_snapshot
+        description: One row per store per product per date
+      - name: product_master
+        description: One row per product
+      - name: store_master
+        description: One row per store
